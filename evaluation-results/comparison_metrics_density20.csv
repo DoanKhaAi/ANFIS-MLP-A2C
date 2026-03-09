@@ -1,0 +1,4 @@
+Method,Success_Rate_%,Avg_Steps_to_Goal,Collision_Rate_%,Avg_Episode_Reward
+NSFPN-ANFIS (Our Method),100.0,18.27,2.875104427736006,35.355
+Rule-Based Fuzzy,100.0,18.0,0.0,41.0
+ANFIS-Direct,0.0,200.0,72.16000000000001,-1579.12
